@@ -9,7 +9,7 @@ Then you should have the following files:
 
 + Mnemosyne (The Actual Program)
 + Mnemosyne.info (The Logo and Programs's information)
-+ Mnemosyne.guide (This guide :D)
-+ Guide_Images/ (The Images used in this guide)
++ Mnemosyne.guide (Mnemosyne's Guide)
++ Guide_Images/ (The Images used in the guide)
 
 Go to "Usage" Section for how to use the Program.
