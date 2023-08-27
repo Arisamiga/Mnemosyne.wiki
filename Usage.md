@@ -1,8 +1,7 @@
 
-There are 2 ways to use Mnemosyne:
+# There are 2 ways to use Mnemosyne:
 
-  Using the CLI (Command Line Interface)
-  --------------------------------------
+## Using the CLI (Command Line Interface)
 
    To use Mnemosyne from the CLI, just type on your shell:
 
@@ -12,8 +11,7 @@ There are 2 ways to use Mnemosyne:
 
 
 
-  Using the GUI (Graphical User Interface)
-  -----------------------------------------
+## Using the GUI (Graphical User Interface)
 
   To use Mnemosyne from the GUI, just double click on the Mnemosyne icon
   and a Window should open, 
