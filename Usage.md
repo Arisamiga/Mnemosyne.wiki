@@ -66,7 +66,7 @@
 
   (Note: The "Back" button will stay disabled when you are on the root directory)
 
-  ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne_result.png)
+  ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyneG_result.png)
 
 
   Using The Menu Bar with the GUI
