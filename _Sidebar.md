@@ -1,5 +1,7 @@
 # Mnemosyne
 
++ [Home](https://github.com/Arisamiga/Mnemosyne/wiki)
+
 + [Requirements](https://github.com/Arisamiga/Mnemosyne/wiki/Requirements)
 
 + [Installation](https://github.com/Arisamiga/Mnemosyne/wiki/Installation)
