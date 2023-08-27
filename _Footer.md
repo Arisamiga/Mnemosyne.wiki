@@ -1,0 +1,1 @@
+-> [Requirements](https://github.com/Arisamiga/Mnemosyne/wiki/Requirements)
