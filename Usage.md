@@ -48,7 +48,7 @@
 
   (Note: The Percentage and Name can be sorted by clicking on them)
 
-  ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyneG_result.png)
+  ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne_Gresult.png)
 
   You can use the scroll bar or your mouse wheel 
   to scroll through the results.
@@ -66,7 +66,7 @@
 
   (Note: The "Back" button will stay disabled when you are on the root directory)
 
-  ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyneG_result.png)
+  ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne_Gresult.png)
 
 
   Using The Menu Bar with the GUI
