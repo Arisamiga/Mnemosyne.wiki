@@ -16,7 +16,7 @@
   To use Mnemosyne from the GUI, just double click on the Mnemosyne icon
   and a Window should open, 
 
-   ![Mnemosyne Window](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne.png)
+   ![Mnemosyne Window](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyneG.png)
 
   click on the file button to select the directory 
   you want to scan.
@@ -48,7 +48,7 @@
 
   (Note: The Percentage and Name can be sorted by clicking on them)
 
-  ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne_result.png)
+  ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyneG_result.png)
 
   You can use the scroll bar or your mouse wheel 
   to scroll through the results.
