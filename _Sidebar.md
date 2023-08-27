@@ -1,7 +1,5 @@
 # Overview
 
-+ [About]()
-
 + [Requirements](https://github.com/Arisamiga/Mnemosyne/wiki/Requirements)
 
 # Mnemosyne
