@@ -83,12 +83,12 @@
 
   The Menu Bar has the following options:
 
-  + Open: Opens window for you to select a directory to scan.
+  + **Open**: Opens window for you to select a directory to scan.
 
-  + Open Current Dir...: Opens the current directory you are in on a window. 
+  + **Open Current Dir...**: Opens the current directory you are in on a window. 
   (Note: This will stay disabled when you have not scanned a directory)
 
-  + About: Opens a window with information about Mnemosyne.
+  + **About**: Opens a window with information about Mnemosyne.
 
-  + Quit: Quits Mnemosyne.
+  + **Quit**: Quits Mnemosyne.
 
