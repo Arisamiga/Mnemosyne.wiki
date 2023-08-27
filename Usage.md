@@ -1,5 +1,5 @@
 
-# There are 2 ways to use Mnemosyne:
+### There are 2 ways to use Mnemosyne:
 
 ## Using the CLI (Command Line Interface)
 
