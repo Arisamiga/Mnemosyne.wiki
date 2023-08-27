@@ -9,4 +9,4 @@
     + [Using the GUI (Graphical User Interface)](https://github.com/Arisamiga/Mnemosyne/wiki/Usage#using-the-gui-graphical-user-interface)
     + [Using The Menu Bar with the GUI](https://github.com/Arisamiga/Mnemosyne/wiki/Usage#using-the-menu-bar-with-the-gui)
 
-### [Notes]()
+### [Notes](https://github.com/Arisamiga/Mnemosyne/wiki/Notes)
