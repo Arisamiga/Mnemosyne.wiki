@@ -1,6 +1,6 @@
 ## ![Mnemosyne Logo](https://github.com/Arisamiga/Mnemosyne/blob/main/images/Mnemosyne_logo.PNG)  Welcome to the Mnemosyne wiki!
 
-Mnemosyne is an open-source disk utility application for AmigaOS 3.2, which can be used to see how much disk space your files and folders are taking up.
+Mnemosyne is an open-source disk utility application for AmigaOS 3.x, which can be used to see how much disk space your files and folders are taking up.
 
 It will help with trying to locate what files and folders are taking the most space out of your disk so you can better manage the space on your disk.
 
