@@ -7,8 +7,16 @@
 
      Mnemosyne <path>
 
-   Where <path> is the path to the directory you want to scan.
+   Where `<path>` is the path to the directory you want to scan.
 
+
+## Using the -g CLI Flag
+
+     Mnemosyne -g <path>
+
+Where `<path>` is the path to the directory you want to scan. 
+
+Adding the `-g` flag will open the GUI and start the scanning process.
 
 
 ## Using the GUI (Graphical User Interface)
