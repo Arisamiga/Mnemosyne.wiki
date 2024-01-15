@@ -10,13 +10,13 @@
    Where `<path>` is the path to the directory you want to scan.
 
 
-## Using the -g CLI Flag
+## Using the GUI CLI Keyword
 
-     Mnemosyne -g <path>
+     Mnemosyne GUI <path>
 
 Where `<path>` is the path to the directory you want to scan. 
 
-Adding the `-g` flag will open the GUI and start the scanning process.
+Adding the GUI Keyword will open the GUI and start the scanning process.
 
 
 ## Using the GUI (Graphical User Interface)
