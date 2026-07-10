@@ -39,9 +39,20 @@ Adding the GUI Keyword will open the GUI and start the scanning process.
   ![Mnemosyne Ready](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne_ready.png)
 
   After you click the Scan button Mnemosyne will start and indicate 
-  that it is scanning the directory
+  that it is scanning the directory including also which directory it
+  is scanning. (Maybe you might see a easter egg sometimes 
+  in your scanning adventures :D)
 
   ![Mnemosyne Scanning](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne_scanning.png)
+
+  And also a seperate window will open with the following:
+
+  ![Mnemosyne Scanning Window](https://github.com/user-attachments/assets/42d5f287-c259-4a40-a820-7bba8dfab1c2)
+
+
+  This will allow you to stop the scanning process any time you want to.
+  (This helps a lot if you are scanning a large directory
+  and it is taking a long time to scan and you want to stop it)
 
   When the scanning is finished, it will show you the results.
 
