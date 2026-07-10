@@ -10,7 +10,9 @@
     + [Using the CLI (Command Line Interface)](https://github.com/Arisamiga/Mnemosyne/wiki/Usage#using-the-cli-command-line-interface)
     + [Using the -g CLI Flag](https://github.com/Arisamiga/Mnemosyne/wiki/Usage#using-the--g-cli-flag)
     + [Using the GUI (Graphical User Interface)](https://github.com/Arisamiga/Mnemosyne/wiki/Usage#using-the-gui-graphical-user-interface)
+    + [Using the Graphical Representation of the Results](https://github.com/Arisamiga/Mnemosyne/wiki/Usage#using-the-graphical-representation-of-the-results)
     + [Using The Menu Bar with the GUI](https://github.com/Arisamiga/Mnemosyne/wiki/Usage#using-the-menu-bar-with-the-gui)
+    + [The out of memory Window..](https://github.com/Arisamiga/Mnemosyne/wiki/Usage#the-out-of-memory-window)
 
 + [ToolTypes](https://github.com/Arisamiga/Mnemosyne/wiki/ToolTypes)
     + [How to use Tooltypes](https://github.com/Arisamiga/Mnemosyne/wiki/ToolTypes#how-to-use-tooltypes)
