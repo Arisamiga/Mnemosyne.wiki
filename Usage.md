@@ -74,8 +74,24 @@ Adding the GUI Keyword will open the GUI and start the scanning process.
 
   (Note: The "Back" button will stay disabled when you are on the root directory)
 
+  ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne_g_root.png)
+
+  Using the Graphical Representation of the Results
+  ---------------------------------------------
+
+  If you have enabled the graph feature, using the ENABLEGRAPH tooltype
+  or the Menu Bar,
+  you will see a graphical representation of the results.
+
   ![Mnemosyne Result](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne_Gresult.png)
 
+  The graph is a treemap style graph that shows the percentage of the
+  directory size visually.
+
+  Each rectangle next to the file or folder in the results represents a
+  rectangle in the graph. 
+  The bigger the rectangle, the more percentage of the directory size it
+  takes up. And they are color coded!!
 
   Using The Menu Bar with the GUI
   -------------------------------
@@ -91,12 +107,39 @@ Adding the GUI Keyword will open the GUI and start the scanning process.
 
   The Menu Bar has the following options:
 
-  + **Open**: Opens window for you to select a directory to scan.
+  + Open: Opens window for you to select a directory to scan.
 
-  + **Open in Workbench...**: Opens the current directory you are in on a window. 
+       * Keyboard Shortcut: **Amiga + O**
+
+  + Open in Workbench...: Opens the current directory you are in on a window. 
   (Note: This will stay disabled when you have not scanned a directory)
 
-  + **About**: Opens a window with information about Mnemosyne.
+       * Keyboard Shortcut: **Amiga + W**
 
-  + **Quit**: Quits Mnemosyne.
+  + About: Opens a window with information about Mnemosyne.
 
+       * Keyboard Shortcut: **Amiga + A**
+
+  + Quit: Quits Mnemosyne.
+     * Keyboard Shortcut: **Amiga + Q**
+
+
+  The out of memory Window..
+  -----------------------------
+
+  Hopefully you will not see this window, but if you do, 
+  it means that Mnemosyne has run out of memory and cannot 
+  continue the scanning process.
+
+  ![Mnemosyne Out of Memory Window](https://github.com/Arisamiga/Mnemosyne/blob/main/images/mnemosyne_oom_window.png)
+
+  Mnemosyne will stop what it is doing and clear any memory it has used
+  to prevent any memory leaks or crashes on your system.
+
+  Each OOM (Out of Memory) window will have a number on it (A error code),
+  which indicates exactly what function or allocation has run out of memory.
+  This is incredibly useful for helping Mnemosyne to be improved and fixed in the future.
+
+  So if you see this window, please report it to me on Github or Aminet
+  and include the number on the window (or a screenshot of the window) 
+  so I can fix it in the future.
