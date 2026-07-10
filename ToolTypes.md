@@ -33,3 +33,10 @@ and then open the icon information window and see the tooltype name)
 
 ## The available tooltypes are:
 + **NOROUND** - This will disable the rounding of certain size values (Mainly the overall size of a folder).
+
++ **ENABLEGRAPH** - This will enable the graph that shows the percentage
+    of the directory size visually in a treemap style.
+    (This is disabled by default as it uses more memory)
+
+    When the graph option is changed, Mnemosyne will exit and you will need to 
+    restart it for the changes to take effect.
